@@ -27,4 +27,14 @@ export const RICH_CONTENT_SLOTS: readonly RichContentSlot[] = [
       },
     },
   },
+  {
+    id: "sectionHeader-promo",
+    afterRow: 2,
+    // Short (e.g. filtered) lists still show the banner, after their last row.
+    whenTooFewRows: "append",
+    content: {
+      type: "sectionHeader",
+      props: {title: 'More products', subTitle: 'Keep scrolling'}
+    },
+  },
 ];

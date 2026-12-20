@@ -25,3 +25,10 @@ const getServerSnapshot = () => DEFAULT_COLUMNS;
 export function useColumnCount(): number {
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }
+
+
+
+/// fr text
+
+"addressValidationReasonZReview": "Please review the address and make the required changes."
+

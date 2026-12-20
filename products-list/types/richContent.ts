@@ -17,9 +17,15 @@ export interface PromoBannerProps {
   theme?: "brand" | "dark" | "light";
 }
 
+export interface SectionHeaderProps {
+  title: string;
+  subTitle?: string;
+}
+
 /** Every rich content type and its props. */
 export interface RichContentPropsMap {
   promoBanner: PromoBannerProps;
+  sectionHeader: SectionHeaderProps;
 }
 
 export type RichContentType = keyof RichContentPropsMap;
